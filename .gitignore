@@ -1,0 +1,9 @@
+# Python / 仮想環境 / キャッシュ
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 学習データとログ
+data/
+lightning_logs/
